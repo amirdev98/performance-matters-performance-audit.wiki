@@ -1,7 +1,8 @@
 <img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/233583757-61dd09ab-39fe-4b1c-bbef-fc767f65611d.png">
-https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=mobile
+
 <img width="2039" alt="image" src="https://user-images.githubusercontent.com/81859699/233589055-d3bd74a0-6a52-4073-8638-72f465bb7f36.png">
 
+<img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/233592140-6a4cf563-ab1b-4701-b398-8af6b0445a45.png">
 
 De Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS), First Contentful Paint (FCP), Speed Index (SI), en Total Blocking Time (TBT) zijn prestatie-indicatoren die aangeven hoe snel een website laadt en functioneert.
 
