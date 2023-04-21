@@ -5,6 +5,7 @@ https://pagespeed.web.dev/analysis/https-www-amac-nl/076y7qn5w5?form_factor=mobi
 
 De Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS), First Contentful Paint (FCP), Speed Index (SI), en Total Blocking Time (TBT) zijn prestatie-indicatoren die aangeven hoe snel een website laadt en functioneert.
 
+
 Om de prestaties van een website te verbeteren, zijn er verschillende kansen en diagnoses geïdentificeerd:
 
 
@@ -12,11 +13,14 @@ Voor de Largest Contentful Paint is het belangrijk om ongebruikte JavaScript en 
 Het is ook belangrijk om ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts.
 
 
+
 Voor Cumulative Layout Shift is het belangrijk om de breedte en hoogte van afbeeldingen in te stellen om onverwachte lay-outverschuivingen te voorkomen.
 
 
 Voor First Contentful Paint is het belangrijk om dezelfde verbeteringen aan te brengen als bij LCP, inclusief het minimaliseren van ongebruikte JavaScript en CSS en ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts en om netwerkbelasting te verminderen.
 
+
 Voor Speed Index is het belangrijk om afbeeldingen in nieuwe formaten te serveren en efficiënt te coderen om te voorkomen dat te grote afbeeldingen worden geladen. Het is ook belangrijk om statische assets met een efficiënte cachebeleid te serveren.
+
 
 Voor Total Blocking Time is het belangrijk om het laden van off-screen afbeeldingen uit te stellen om het totale blokkerende tijd te verminderen. Dit kan worden bereikt door afbeeldingen lazy te laden.
