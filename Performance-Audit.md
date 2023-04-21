@@ -9,7 +9,7 @@ De Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS), First Contentf
 
 Om de prestaties van een website te verbeteren, zijn er verschillende kansen en diagnoses geïdentificeerd:
 
-
+# Largest Contentful
 Voor de Largest Contentful Paint is het belangrijk om ongebruikte JavaScript en CSS te verminderen door de ongebruikte code te vinden en te verwijderen, de JavaScript te minifyen en ongebruikte CSS uit build-bestanden te halen.
 Het is ook belangrijk om ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts.
 
