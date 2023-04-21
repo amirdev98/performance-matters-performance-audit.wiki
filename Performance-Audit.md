@@ -23,7 +23,7 @@ Voor Cumulative Layout Shift is het belangrijk om de breedte en hoogte van afbee
 
 Voor First Contentful Paint is het belangrijk om dezelfde verbeteringen aan te brengen als bij LCP, inclusief het minimaliseren van ongebruikte JavaScript en CSS en ervoor te zorgen dat tekst zichtbaar blijft tijdens het laden van webfonts en om netwerkbelasting te verminderen.
 
-Speed Index
+# Speed Index
 
 Voor Speed Index is het belangrijk om afbeeldingen in nieuwe formaten te serveren en efficiënt te coderen om te voorkomen dat te grote afbeeldingen worden geladen. Het is ook belangrijk om statische assets met een efficiënte cachebeleid te serveren.
 
